@@ -29,7 +29,7 @@ Here the color coded planes of the 5 cubes are projected out to 30 squares align
  <img src="https://John-Kostick.github.io/vzome-sharing/2022/05/08/10-08-46-Rhombicosidodeca/Rhombicosidodeca.png" />
 </vzome-viewer>
 
-Projecting the 30 squares further out, to align with faces of a Great Rhombicosidodecahedron.  
+Projecting the 30 squares further out, to align with faces of a Convex Great Rhombicosidodecahedron,, also called a Truncated Icosidodecahedron, an Archimedean solid.  
 
 <vzome-viewer style="width: 87%; height: 60vh; margin: 5%"
       src="https://John-Kostick.github.io/vzome-sharing/2022/05/08/10-39-14-Five-Cube-expansion/Five-Cube-expansion.vZome" >
