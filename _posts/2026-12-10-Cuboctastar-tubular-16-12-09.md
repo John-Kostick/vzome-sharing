@@ -38,6 +38,34 @@ A 3D design created in vZome.  Use your mouse or touch to interact.
 </figure>
 
 
-![IMG 0244](//github.com/user-attachments/assets/b65c9623-d8e5-4314-a40e-024ed8aad8bc)
+![IMG_1218](https://github.com/user-attachments/assets/e5613801-673c-47ed-b2cd-c120fd616d55)
+
+
+This next model is of 6 decagrams, or 10-point stars intersecting.  As with the 4-plane model above, the construction method is to build paneled tubular segments around the heartlines, using a hub copied to each point of intersection of heartlines, and projecting the panels of the hub to define the panels of the tubular structure. In this case, the hub is a Rhombicosidodecahedron proportioned such that it's radials are of the same directional system as the heartlines.<img width="1730" height="1662" alt="IMG_1217" src="https://github.com/user-attachments/assets/ca410385-9923-4495-a1cd-b9d15f67afbf" />
+<img width="1730" height="1662" alt="IMG_1217" src="https://github.com/user-attachments/assets/33052e79-c262-46eb-83a5-c57c1bc5b740" />
+ 
+
+
+
+<figure style="width: 87%; margin: 5%">
+ 
+ 
+ <vzome-viewer style="width: 100%; height: 60dvh" show-scenes='named'
+       src="https://John-Kostick.github.io/vzome-sharing/2026/12/10/14-44-17-Tubular-6-plane-star/Tubular-6-plane-star.vZome" >
+   <img  style="width: 100%"
+       src="https://John-Kostick.github.io/vzome-sharing/2026/12/10/14-44-17-Tubular-6-plane-star/Tubular-6-plane-star.png" >
+ </vzome-viewer>
+
+ <figcaption style="text-align: center; font-style: italic;">
+    Tubular Six Decagram Star
+ </figcaption>
+</figure>
+
+
+
+
+
+
+![IMG_1217](https://github.com/user-attachments/assets/3e0fdd4e-641b-4d02-abe8-5e48e7de2e22)
 
 
