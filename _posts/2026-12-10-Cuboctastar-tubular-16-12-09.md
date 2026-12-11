@@ -66,15 +66,16 @@ This 3rd model is a ten plane star, having 10 intersecting hexagrams.  As with t
 
 
 <figure style="width: 87%; margin: 5%">
- 
- 
- <vzome-viewer style="width: 100%; height: 60dvh" show-scenes='named'
-       src="https://John-Kostick.github.io/vzome-sharing/2026/12/10/16-20-23-10-plane-star-Tubular-2/10-plane-star-Tubular-2.vZome" >
-   <img  style="width: 100%"
-       src="https://John-Kostick.github.io/vzome-sharing/2026/12/10/16-20-23-10-plane-star-Tubular-2/10-plane-star-Tubular-2.png" >
- </vzome-viewer>
+  
+  
+  <vzome-viewer style="width: 100%; height: 60dvh" show-scenes='named'
+        src="https://John-Kostick.github.io/vzome-sharing/2026/12/11/15-26-22-10-Plane-tubular-star-Simple/10-Plane-tubular-star-Simple.vZome" >
+    <img  style="width: 100%"
+        src="https://John-Kostick.github.io/vzome-sharing/2026/12/11/15-26-22-10-Plane-tubular-star-Simple/10-Plane-tubular-star-Simple.png" >
+  </vzome-viewer>
 
- <figcaption style="text-align: center; font-style: italic;">
-    Tubular 10 Plane Star
- </figcaption>
+  <figcaption style="text-align: center; font-style: italic;">
+     Tubular 10 Plane Star
+  </figcaption>
 </figure>
+
