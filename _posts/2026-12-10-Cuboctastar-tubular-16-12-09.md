@@ -64,6 +64,8 @@ This next model is of 6 decagrams, or 10-point stars intersecting.  As with the 
 
 This 3rd model is a ten plane star, having 10 intersecting hexagrams.  As with the other 2, the points of a hub are used to project planes of the tubular segments surrounding the heartlines.  The hub in this case is a Truncated Icosahedron proportioned so as to have radials of the same directional system as the heartlines.  Note that the second scene shows a tubular segment constructed as a panels only convex hull between two hubs located at points of intersection of heartlines.  This is a most complex model, due to the pattern of intersections.  It has yet to be printed, though the files are prepared.  
 
+Another rendering can be viewed [Here](https://skfb.ly/pRsQr)
+
 
 <figure style="width: 87%; margin: 5%">
  
