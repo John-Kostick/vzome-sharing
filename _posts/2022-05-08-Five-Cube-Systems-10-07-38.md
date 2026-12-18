@@ -22,14 +22,14 @@ A 3D design created in vZome.  Use your mouse or touch to interact.
   <img src="https://John-Kostick.github.io/vzome-sharing/2022/05/08/10-07-38-Five-Cube-Systems/Five-Cube-Systems.png" />
 </vzome-viewer>
 
-Here the color coded planes of the 5 cubes are projected out to 30 squares aligned with a Rhombicosidodecahedron.  Within this polyhedron, the 5 cubic systems are at least partially entangled with each other.  From this hull outward, the 5 3-axis systems can emerge from intersection.  
+Here the color coded planes of the 5 cubes are projected out to 30 squares aligned with a Rhombicosidodecahedron.  Within this polyhedron, the 5 cubic systems are at least partially entangled with each other.  From this hull outward, the 5 cubic systems can emerge from intersection.  
 
 <vzome-viewer style="width: 87%; height: 60vh; margin: 5%"
       src="https://John-Kostick.github.io/vzome-sharing/2022/05/08/10-08-46-Rhombicosidodeca/Rhombicosidodeca.vZome" >
  <img src="https://John-Kostick.github.io/vzome-sharing/2022/05/08/10-08-46-Rhombicosidodeca/Rhombicosidodeca.png" />
 </vzome-viewer>
 
-Projecting the 30 squares further out, to align with faces of a Convex Great Rhombicosidodecahedron,, also called a Truncated Icosidodecahedron, an Archimedean solid.  
+Projecting the 30 squares further out, to align with faces of a Convex Great Rhombicosidodecahedron, also called a Truncated Icosidodecahedron, an Archimedean solid.  
 
 <vzome-viewer style="width: 87%; height: 60vh; margin: 5%"
       src="https://John-Kostick.github.io/vzome-sharing/2022/05/08/10-39-14-Five-Cube-expansion/Five-Cube-expansion.vZome" >
