@@ -13,7 +13,7 @@ description:
  - [data assets and more info](<https://github.com/John-Kostick/vzome-sharing/tree/main/2022/05/08/10-07-38-Five-Cube-Systems/>)
  
 {% endcomment %}
-  Five cubic, or Cartesian systems inherent in icosahedral symmetry.  Here, five cubes are intersecting each other, inscribed in a dodecahedron indicated by vertices.  
+  Five cubic, or Cartesian systems inherent in icosahedral symmetry.  Here, five cubes are intersecting each other, inscribed in a dodecahedron indicated by vertices. This is known as a Compound of Five Cubes.  
 
 A 3D design created in vZome.  Use your mouse or touch to interact.
 
